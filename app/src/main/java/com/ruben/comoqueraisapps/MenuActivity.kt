@@ -13,6 +13,7 @@ import com.ruben.comoqueraisapps.DotHunter.DotHunterActivity
 import com.ruben.comoqueraisapps.EjercicioRepaso.ReviewActivity
 import com.ruben.comoqueraisapps.HelloApp.MainActivity
 import com.ruben.comoqueraisapps.IMCApp.IMCActivity
+import com.ruben.comoqueraisapps.IntCalculator.CalculatorActivity
 import com.ruben.comoqueraisapps.Memory.MemoryActivity
 import com.ruben.comoqueraisapps.MessageApp.MessageActivity
 import com.ruben.comoqueraisapps.SuperheroApp.SuperheroListActivity
@@ -38,6 +39,7 @@ class MenuActivity : AppCompatActivity() {
         val btnCalcutreladora = findViewById<Button>(R.id.btnCalcutreladora)
         val btnMemory = findViewById<Button>(R.id.btnMemory)
         val btnTicTacToe = findViewById<Button>(R.id.btnTicTacToe)
+        val btnIntCalculator = findViewById<Button>(R.id.btnIntCalculator)
 
         btnHelloApp.setOnClickListener { navigateToHelloApp() }
         btnMessageApp.setOnClickListener { navigateToMessageApp() }
@@ -49,6 +51,7 @@ class MenuActivity : AppCompatActivity() {
         btnCalcutreladora.setOnClickListener { navigateToCalcutreladora() }
         btnMemory.setOnClickListener { navigateToMemory() }
         btnTicTacToe.setOnClickListener { navigateToTicTacToe() }
+        btnIntCalculator.setOnClickListener { navigateToIntCalculator() }
     }
 
     private fun navigateToHelloApp() {
@@ -89,6 +92,10 @@ class MenuActivity : AppCompatActivity() {
     }
     private fun navigateToTicTacToe() {
         var intent = Intent(this, TicTacToeActivity::class.java)
+        startActivity(intent)
+    }
+    private fun navigateToIntCalculator() {
+        var intent = Intent(this, CalculatorActivity::class.java)
         startActivity(intent)
     }
 
